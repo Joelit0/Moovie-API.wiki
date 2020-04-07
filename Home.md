@@ -204,7 +204,27 @@
 </table>
 
 **RESPONSE:**
-
+```
+{
+    "email": "joelalagarcia@gmail.com",
+    "full_name": "Joel Alayon",
+    "photo_path": "https://d17dednewomw88.cloudfront.net/assets/images/team/joel-alayon-d5e949a8.jpg",
+    "password_salt": "false_password",
+    "password_hash": "HD72E82ND2JHFDS78SDJ3",
+    "lists": [
+        {
+             "name": "My first list",
+             "description": "This is my first movies list",
+             "public": false
+        },
+        {
+             "name": "A list",
+             "description": "This a empty list",
+             "public" : false
+        }
+    ]
+}
+```
 ### Update user profile:
 <table>
     <tr>
