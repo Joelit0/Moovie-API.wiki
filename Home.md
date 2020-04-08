@@ -1,4 +1,5 @@
 # Moovie API
+## Parameters:
 
 ## Movies:
 
@@ -171,14 +172,7 @@ Status: 200 OK
 ```
 **RESPONSE:**
 ```
-Status: 200 OK
-```
-```
-{
-     "name": "Updated List",
-     "description": "This list is updated",
-     "public": false
-}
+Status: 204 No content
 ```
 
 ### Delete list:
@@ -190,7 +184,9 @@ Status: 200 OK
 
 **RESPONSE:**
 
-`Status: 204 No Content`
+```
+Status: 204 No content
+```
 
 ### Add movie to list:
 <table>
@@ -219,23 +215,7 @@ Status: 200 OK
 
 **RESPONSE:**
 ```
-Status: 200 OK
-```
-```
-{
-    "title": "The Lord of the Rings: The Return of the King",
-    "tagline": "The eye of the enemy is moving.",
-    "overview": "The culmination of nearly 10 years' work and conclusion to Peter Jackson's epic trilogy based on the timeless J.R.R. Tolkien classic, The Lord of the Rings: The Return of the King presents the final confrontation between the forces of good and evil fighting for control of the future of Middle-earth. Hobbits Frodo and Sam reach Mordor in their quest to destroy the `one ring', while Aragorn leads the forces of good against Sauron's evil army at the stone city of Minas Tirith.",
-    "release_date": "2003-12-26",
-    "poster_url": "https://images-na.ssl-images-amazon.com/images/I/71X6YzwV0gL._AC_SY741_.jpg",
-    "backdorp_url": "https://images-na.ssl-images-amazon.com/images",
-    "imdb_id": "6152",
-    "video": {
-        "size": 178,
-        "type": ".mp4",
-        "url": "www.youtube.com/ldhkjhfe738628hf23"
-    }
-}
+Status: 204 No content
 ```
 
 ### Remove movie from list:
@@ -247,14 +227,16 @@ Status: 200 OK
 
 **RESPONSE:**
 
-`Status: 204 No Content`
+```
+Status: 204 No content
+```
 
 ## Genres:
 
 ### Get genres:
 <table>
     <tr>
-        <td>GET /genres/</td>
+        <td>GET /genres</td>
     </tr>
 </table>
 
@@ -343,13 +325,7 @@ Status: 200 OK
 
 **RESPONSE:**
 ```
-Status: 200 OK
-```
-```
-{
-    "email": "joelalagarcia@gmail.com",
-    "full_name": "Joel Alayon"
-}
+Status: 204 No content
 ```
 
 ### Upload user photo:
@@ -368,12 +344,7 @@ Status: 200 OK
 
 **RESPONSE:**
 ```
-Status: 200 OK
-```
-```
-{
-    "photo_path": "https://tanzolymp.com/images/default-non-user-no-photo-1.jpg",
-}
+Status: 204 No content
 ```
 
 ### Delete user photo:
@@ -385,4 +356,6 @@ Status: 200 OK
 
 **RESPONSE:**
 
-`Status: 204 No Content`
+```
+Status: 204 No content
+```
