@@ -1,6 +1,10 @@
 # Moovie API
 ## Parameters:
-
+|     Name      |     Type      |   Description  |
+| ------------- | ------------- | -------------- | 
+| ``            |               |                |
+| ``            |               |                |
+| ``            |               |                |
 ## Movies:
 
 ### List movies:
@@ -111,11 +115,11 @@ Status: 200 OK
 
 **INPUT:**
 
-|     Name      |     Type      |   Descrpition  |
+|     Name      |     Type      |   Description  |
 | ------------- | ------------- | -------------- | 
 | `name`          | `string`        | A `name` for this list.|
 | `description`   | `string`        | A `description` for this list.|
-| `public`        | `boolean`       | The `state` of the list. When true, the gist will be `public` and available for anyone to see. When false, the gist will be `private` and not available for anyone to see.|
+| `public`        | `boolean`       | The `state` of the list. When true, the list will be `public` and available for anyone to see. When false, the list will be `private` and not available for anyone to see.|
 
 **EXAMPLE:**
 ```
