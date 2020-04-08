@@ -11,6 +11,9 @@
 
 **RESPONSE:**
 ```
+Status: 200 OK
+```
+```
 [
     {
         "title": "The Lord of the Rings: The Fellowship of the Ring",
@@ -41,14 +44,18 @@
     }
 ]
 ```
+
 ### Get movie:
 <table>
     <tr>
-        <td>GET /movies/:id</td>
+        <td>GET /movies/:movie_id</td>
     </tr>
 </table>
 
 **RESPONSE:**
+```
+Status: 200 OK
+```
 ```
 {
     "title": "The Lord of the Rings: The Fellowship of the Ring",
@@ -65,16 +72,20 @@
     }
 } 
 ```
+
 ## Lists:
 
 ### Get user lists:
 <table>
     <tr>
-        <td>GET /users/:id/lists</td>
+        <td>GET /users/:user_id/lists</td>
     </tr>
 </table>
 
 **RESPONSE:**
+```
+Status: 200 OK
+```
 ```
 [
     {
@@ -89,10 +100,11 @@
     }
 ]
 ```
+
 ### Create list:
 <table>
     <tr>
-        <td>POST /users/:id/lists</td>
+        <td>POST /users/:user_id/lists</td>
     </tr>
 </table>
 
@@ -114,6 +126,9 @@
 ```
 **RESPONSE:**
 ```
+Status: 201 Created
+```
+```
 {
      "name": "Test List",
      "description": "This is a test list",
@@ -123,11 +138,14 @@
 ### Show list:
 <table>
     <tr>
-        <td>GET /users/:id/lists/:id</td>
+        <td>GET /users/:user_id/lists/:list_id</td>
     </tr>
 </table>
 
 **RESPONSE:**
+```
+Status: 200 OK
+```
 ```
 {
     "name": "My first list",
@@ -135,10 +153,11 @@
     "public": true
 }
 ```
+
 ### Update list:
 <table>
     <tr>
-        <td>PUT /users/:id/lists/:id</td>
+        <td>PUT /users/:user_id/lists/:list_id</td>
     </tr>
 </table>
 
@@ -152,16 +171,20 @@
 ```
 **RESPONSE:**
 ```
+Status: 200 OK
+```
+```
 {
      "name": "Updated List",
      "description": "This list is updated",
      "public": false
 }
 ```
+
 ### Delete list:
 <table>
     <tr>
-        <td>DELETE /users/:id/lists/:id</td>
+        <td>DELETE /users/:user_id/lists/:list_id</td>
     </tr>
 </table>
 
@@ -172,7 +195,7 @@
 ### Add movie to list:
 <table>
     <tr>
-        <td>PUT users/:id/lists/:id/movies</td>
+        <td>PUT users/:user_id/lists/:list_id/movies</td>
     </tr>
 </table>
 
@@ -196,6 +219,9 @@
 
 **RESPONSE:**
 ```
+Status: 200 OK
+```
+```
 {
     "title": "The Lord of the Rings: The Return of the King",
     "tagline": "The eye of the enemy is moving.",
@@ -211,10 +237,11 @@
     }
 }
 ```
+
 ### Remove movie from list:
 <table>
     <tr>
-        <td>DELETE /users/:id/lists/:id/movies/:id</td>
+        <td>DELETE /users/:user_id/lists/:list_id/movies/:movie_id</td>
     </tr>
 </table>
 
@@ -232,6 +259,9 @@
 </table>
 
 **RESPONSE:**
+```
+Status: 200 OK
+```
 ```
 [
     {
@@ -260,16 +290,20 @@
     }
 ]
 ```
+
 ## User profile:
 
 ### Get user profile:
 <table>
     <tr>
-        <td>GET /users/:id</td>
+        <td>GET /users/:user_id</td>
     </tr>
 </table>
 
 **RESPONSE:**
+```
+Status: 200 OK
+```
 ```
 {
     "email": "joelalagarcia@gmail.com",
@@ -291,32 +325,37 @@
     ]
 }
 ```
+
 ### Update user profile:
 <table>
     <tr>
-        <td>PUT /users/:id</td>
+        <td>PUT /users/:user_id</td>
     </tr>
 </table>
 
 **EXAMPLE:**
-```
-{
-    "email": "joelalagarcia@gmail.com",
-    "full_name": "Joel AlayOn"
-}
-```
-
-**RESPONSE:**
 ```
 {
     "email": "joelalagarcia@gmail.com",
     "full_name": "Joel Alayon"
 }
 ```
+
+**RESPONSE:**
+```
+Status: 200 OK
+```
+```
+{
+    "email": "joelalagarcia@gmail.com",
+    "full_name": "Joel Alayon"
+}
+```
+
 ### Upload user photo:
 <table>
     <tr>
-        <td>PUT /users/:id/photo_path</td>
+        <td>PUT /users/:user_id/photo_path</td>
     </tr>
 </table>
 
@@ -329,14 +368,18 @@
 
 **RESPONSE:**
 ```
+Status: 200 OK
+```
+```
 {
     "photo_path": "https://tanzolymp.com/images/default-non-user-no-photo-1.jpg",
 }
 ```
+
 ### Delete user photo:
 <table>
     <tr>
-        <td>DELETE /users/:id/photo_path</td>
+        <td>DELETE /users/:user_id/photo_path</td>
     </tr>
 </table>
 
