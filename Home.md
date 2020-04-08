@@ -96,6 +96,22 @@
     </tr>
 </table>
 
+**INPUT:**
+
+|     Name      |     Type      |   Descrpition  |
+| ------------- | ------------- | -------------- | 
+| `name`          | `string`        | A `name` for this list.|
+| `description`   | `string`        | A `description` for this list.|
+| `public`        | `boolean`       | The `state` of the list. When true, the gist will be `public` and available for anyone to see. When false, the gist will be `private` and not available for anyone to see.|
+
+**EXAMPLE:**
+```
+{
+     "name": "Test List",
+     "description": "This is a test list ",
+     "public": true
+}
+```
 **RESPONSE:**
 ```
 {
@@ -126,8 +142,21 @@
     </tr>
 </table>
 
+**EXAMPLE:**
+```
+{
+     "name": "Updated List",
+     "description": "This list is updated",
+     "public": false
+}
+```
 **RESPONSE:**
 ```
+{
+     "name": "Updated List",
+     "description": "This list is updated",
+     "public": false
+}
 ```
 ### Delete list:
 <table>
@@ -137,6 +166,8 @@
 </table>
 
 **RESPONSE:**
+
+`Status: 204 No Content`
 
 ### Add movie to list:
 <table>
