@@ -1,10 +1,10 @@
 # Moovie API
 ## Parameters:
-|     Name      |     Type      |   Description  |
-| ------------- | ------------- | -------------- | 
-| `user_id`     |               |                |
-| `movie_id`    |               |                |
-| `list_id`     |               |                |
+|     Name      |     Type      |   Description   |
+| ------------- | ------------- | --------------  | 
+| `user_id`     |     `int`     |Identify a user. |
+| `movie_id`    |     `int`     |Identify a movie.|
+| `list_id`     |     `int`     |Identify a list. |
 ## Movies:
 
 ### List movies:
