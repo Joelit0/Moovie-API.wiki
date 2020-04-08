@@ -2,9 +2,9 @@
 ## Parameters:
 |     Name      |     Type      |   Description  |
 | ------------- | ------------- | -------------- | 
-| ``            |               |                |
-| ``            |               |                |
-| ``            |               |                |
+| `user_id`     |               |                |
+| `movie_id`    |               |                |
+| `list_id`     |               |                |
 ## Movies:
 
 ### List movies:
@@ -202,18 +202,7 @@ Status: 204 No content
 **EXAMPLE:**
 ```
 {
-    "title": "The Lord of the Rings: The Return of the King",
-    "tagline": "The eye of the enemy is moving.",
-    "overview": "The culmination of nearly 10 years' work and conclusion to Peter Jackson's epic trilogy based on the timeless J.R.R. Tolkien classic, The Lord of the Rings: The Return of the King presents the final confrontation between the forces of good and evil fighting for control of the future of Middle-earth. Hobbits Frodo and Sam reach Mordor in their quest to destroy the `one ring', while Aragorn leads the forces of good against Sauron's evil army at the stone city of Minas Tirith.",
-    "release_date": "2003-12-26",
-    "poster_url": "https://images-na.ssl-images-amazon.com/images/I/71X6YzwV0gL._AC_SY741_.jpg",
-    "backdorp_url": "https://images-na.ssl-images-amazon.com/images",
-    "imdb_id": "6152",
-    "video": {
-        "size": 178,
-        "type": ".mp4",
-        "url": "www.youtube.com/ldhkjhfe738628hf23"
-    }
+    "movie_id" : 7281538
 }
 ```
 
