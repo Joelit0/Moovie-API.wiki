@@ -359,3 +359,14 @@ Status: 204 No content
 ```
 Status: 204 No content
 ```
+## Response schema error
+### Status: 400 Bad Request
+The server cannot or will not process the request due to something that is perceived to be a client error (e.g., malformed request syntax, invalid request message framing, or deceptive request routing).
+
+**RESPONSE:**
+```
+{
+    "message": "Bad request",
+    "documentation_url": ""
+}
+```
