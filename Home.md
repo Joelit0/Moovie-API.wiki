@@ -17,7 +17,8 @@
 **QUERY PARAMETERS:**
 |     Name      |     Type      |   Description   |
 | ------------- | ------------- | --------------  | 
-|   `sort`      |     `string`  | Sort can take 2 values: `ASC` and `DESC`. `ASC` sorts in ascending order and `DESC` sorts in descending order. Example of sorting in ascending order: `http://api.movie.com/movies?sort=ASC`. In the case of wanting to sort by `release_date` in ascending order it would be like this: `sort=release_date:asc`|
+|   `sort`      |     `string`  | The `sort` can take 4 values: `ASC`, `DESC`, `sort = release_date: ASC`, `sort = release_date: DESC`. `ASC` sorts in ascending order and `DESC` sorts in descending order. By default it will sort by `title`. Example of ordering in ascending order: `http://api.moovie.com/movies?sort=ASC`, that would return the movies ordered in ascending order by their `title`. In case you want to sort by `release_date` in ascending order, it would be like this: sort = release_date: asc, that would return the movies ordered in ascending order by their release date.
+ |
 |        |               |                 |
 |               |               |                 |
 
