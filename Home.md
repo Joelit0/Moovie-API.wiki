@@ -15,12 +15,11 @@
 </table>
 
 **QUERY PARAMETERS:**
-|     Name      |     Type      |   Description   |
-| ------------- | ------------- | --------------  | 
-|   `sort`      |     `string`  | The `sort` can take 4 values: `ASC`, `DESC`, `sort = release_date: ASC`, `sort = release_date: DESC`. `ASC` sorts in ascending order and `DESC` sorts in descending order. By default it will sort by `title`. Example of ordering in ascending order: `http://api.moovie.com/movies?sort=ASC`, that would return the movies ordered in ascending order by their `title`. In case you want to sort by `release_date` in ascending order, it would be like this: sort = release_date: asc, that would return the movies ordered in ascending order by their release date.
- |
-|        |               |                 |
-|               |               |                 |
+|     Name      |     Type      |        Required / Optional         |   Description   |
+| ------------- | ------------- | -------------- | --------------  | 
+|   `sort`      |     `string`  | `optional`               | The `sort` can take 4 values: `ASC`, `DESC`, `release_date: ASC`, `release_date: DESC`. `ASC` sorts in ascending order and `DESC` sorts in descending order. By default it will sort by `title`. Example of ordering in ascending order: `http://api.moovie.com/movies?sort=ASC`, that would return the movies ordered in ascending order by their `title`. In case you want to sort by `release_date` in ascending order, it would be like this: `sort = release_date: asc`.|
+|  `limit`       |   `int`       |      `optional`          |`limit` receives a number indicating the number of items the user wants to see. `GET /movies? Limit = 30` that would return a maximum of 30 movies|
+| `title`        |      `string`         | `optional` |`title` receives the title of the movie that the user wants to filter. If the user wants to search for the movie "Titanic" would it look like this `GET movies? "title" = "Titanic" `.In case the movie does not exist it will not return anything.|
 
 **RESPONSE:**
 ```
