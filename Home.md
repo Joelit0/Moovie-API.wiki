@@ -17,9 +17,8 @@
 **QUERY PARAMETERS:**
 |     Name      |     Type      |   Description   |
 | ------------- | ------------- | --------------  | 
-|   `sort`      |     `string`  | Sort can take 2 `ASC` and `DESC` values. `ASC` sorts in ascending order and `DESC` sorts in descending order. Example of sorting in ascending order: `http://api.movie.com/movies?sort=ASC`. 
-In the case of wanting to sort by date in ascending order it would be like this: `sort=year:asc` |
-|   `page`      |               |                 |
+|   `sort`      |     `string`  | Sort can take 2 values: `ASC` and `DESC`. `ASC` sorts in ascending order and `DESC` sorts in descending order. Example of sorting in ascending order: `http://api.movie.com/movies?sort=ASC`. In the case of wanting to sort by `release_date` in ascending order it would be like this: `sort=release_date:asc`|
+|        |               |                 |
 |               |               |                 |
 
 **RESPONSE:**
