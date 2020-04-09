@@ -1,10 +1,37 @@
 # Moovie API
-## Parameters:
+
+# Index
+## 1-[Parameters](https://github.com/JoelAlayon123/Moovie-API/wiki#parameters)
+## 2-[Movies](https://github.com/JoelAlayon123/Moovie-API/wiki#movies)
+### 2.1-[List movies](https://github.com/JoelAlayon123/Moovie-API/wiki#list-movies)
+### 2.2-[Get movie](https://github.com/JoelAlayon123/Moovie-API/wiki#get-movie)
+## 3-[Lists](https://github.com/JoelAlayon123/Moovie-API/wiki#lists)
+### 3.1-[Get users lists](https://github.com/JoelAlayon123/Moovie-API/wiki#get-user-lists)
+### 3.2-[Create list]( https://github.com/JoelAlayon123/Moovie-API/wiki#create-list)
+### 3.3-[Show list](https://github.com/JoelAlayon123/Moovie-API/wiki#show-list)
+### 3.4-[Update list](https://github.com/JoelAlayon123/Moovie-API/wiki#update-list)
+### 3.5-[Delete list](https://github.com/JoelAlayon123/Moovie-API/wiki#delete-list)
+### 3.6-[Add movie to list](https://github.com/JoelAlayon123/Moovie-API/wiki#add-movie-to-list)
+### 3.7-[Delete movie from list]( https://github.com/JoelAlayon123/Moovie-API/wiki#remove-movie-from-list)
+## 4-[Genres](https://github.com/JoelAlayon123/Moovie-API/wiki#genres)
+### 4.1-[Get genres](https://github.com/JoelAlayon123/Moovie-API/wiki#get-genres)
+## 5-[User profile](https://github.com/JoelAlayon123/Moovie-API/wiki#user-profile)
+### 5.1-[Get user profile](https://github.com/JoelAlayon123/Moovie-API/wiki#get-user-profile)
+### 5.2-[Update user profile](https://github.com/JoelAlayon123/Moovie-API/wiki#update-user-profile)
+### 5.3-[Update user photo]( https://github.com/JoelAlayon123/Moovie-API/wiki#upload-user-photo)
+### 5.4-[Delete user photo]( https://github.com/JoelAlayon123/Moovie-API/wiki#delete-user-photo)
+## 6-[Response error schema](https://github.com/JoelAlayon123/Moovie-API/wiki#response-schema-error)
+### 6.1-[Status: 400 Bad Request](https://github.com/JoelAlayon123/Moovie-API/wiki#status-400-bad-request)
+### 6.2-[Status: 404 Not Found](https://github.com/JoelAlayon123/Moovie-API/wiki#status-404-not-found)
+### 6.3-[Status: 500 Internal Server Error](https://github.com/JoelAlayon123/Moovie-API/wiki#status-500-internal-server-error)
+
+##  Parameters 
 |     Name      |     Type      |   Description   |
 | ------------- | ------------- | --------------  | 
 | `user_id`     |     `int`     |Identify a `user`. |
 | `movie_id`    |     `int`     |Identify a `movie`.|
 | `list_id`     |     `int`     |Identify a `list`. |
+
 ## Movies:
 
 ### List movies:
@@ -359,7 +386,8 @@ Status: 204 No content
 ```
 Status: 204 No content
 ```
-## Response schema error
+## Response error schema
+
 ### Status: 400 Bad Request
 The server cannot or will not process the request due to something that is perceived to be a client error (e.g., malformed request syntax, invalid request message framing, or deceptive request routing).
 
