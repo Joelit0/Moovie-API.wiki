@@ -367,6 +367,6 @@ The server cannot or will not process the request due to something that is perce
 ```
 {
     "message": "Bad request",
-    "documentation_url": ""
+    "documentation_url": "https://github.com/JoelAlayon123/Moovie-API/wiki#moovie-api"
 }
 ```
