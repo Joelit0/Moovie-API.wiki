@@ -14,6 +14,14 @@
     </tr>
 </table>
 
+**QUERY PARAMETERS:**
+|     Name      |     Type      |   Description   |
+| ------------- | ------------- | --------------  | 
+|   `sort`      |     `string`  | Sort can take 2 `ASC` and `DESC` values. `ASC` sorts in ascending order and `DESC` sorts in descending order. Example of sorting in ascending order: `http://api.movie.com/movies?sort=ASC`. 
+In the case of wanting to sort by date in ascending order it would be like this: `sort=year:asc` |
+|   `page`      |               |                 |
+|               |               |                 |
+
 **RESPONSE:**
 ```
 Status: 200 OK
