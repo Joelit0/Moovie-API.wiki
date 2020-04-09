@@ -367,6 +367,29 @@ The server cannot or will not process the request due to something that is perce
 ```
 {
     "message": "Bad request",
-    "documentation_url": "https://github.com/JoelAlayon123/Moovie-API/wiki#moovie-api"
+    "documentation_url": "https://github.com/JoelAlayon123/Moovie-API/wiki#status-400-bad-request"
+}
+```
+`GET /movies/genres` Would return `400` because that path doesn't exist.
+
+### Status: 404 Not Found
+The origin server did not find a current representation for the target resource or is not willing to disclose that one exists.
+
+**RESPONSE:**
+```
+{
+    "message": "Not found",
+    "documentation_url": "https://github.com/JoelAlayon123/Moovie-API/wiki#status-404-not-found"
+}
+```
+
+### Status: 500 Internal Server Error
+The server encountered an unexpected condition that prevented it from fulfilling the request.
+
+**RESPONSE:**
+```
+{
+    "message": "Internal server error",
+    "documentation_url": "https://github.com/JoelAlayon123/Moovie-API/wiki#status-500-internal-server-error"
 }
 ```
