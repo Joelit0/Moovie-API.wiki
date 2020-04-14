@@ -410,6 +410,7 @@ The origin server did not find a current representation for the target resource 
     "documentation_url": "https://github.com/JoelAlayon123/Moovie-API/wiki#status-404-not-found"
 }
 ```
+`GET /users/:7291` This would give an error if the server could not find what was requested.
 
 ### Status: 500 Internal Server Error
 The server encountered an unexpected condition that prevented it from fulfilling the request.
