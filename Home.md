@@ -44,7 +44,8 @@
 **QUERY PARAMETERS:**
 |     Name      |     Type      |        Required / Optional         |   Description   |
 | ------------- | ------------- | -------------- | --------------  | 
-|   `sort`      |     `string`  | `optional`               | The `sort` can take 4 values: `ASC`, `DESC`, `release_date: ASC`, `release_date: DESC`. `ASC` sorts in ascending order and `DESC` sorts in descending order. By default it will sort by `title`. Example of ordering in ascending order: `http://api.moovie.com/movies?sort=ASC`, that would return the movies ordered in ascending order by their `title`. In case you want to sort by `release_date` in ascending order, it would be like this: `sort = release_date: asc`.|
+|   `sort_by`      |     `string`  | `optional`               | The `sort_by` can take 2 values: `title` and `created_at`. By default it will be sorted by `title`, so there is no need to do `sort_by = title`. In case you want to sort by `release_date`, it would be like this: `sort_by = release_date`|
+|   `sort_order`      |     `string`  | `optional`               | The `sort_order` can take 2 values: `asc` and `desc`. `asc` sorts in ascending order and` desc` sorts in descending order. By default, it will be sorted by `asc`, so there is no need to do `sort_order = asc`. In case you want to sort by `desc`, it would be like this: ` sort_order = desc`|
 |  `page`       |   `int`       |      `optional`          |`page` receives a number indicating the page the user wants to view. Each page contains a maximum of 20 movies. If the user wanted to see page 5, it would look like this `GET movies?page = 5`|
 | `title`        |      `string`         | `optional` |`title` receives the title of the movie that the user wants to filter. If the user wants to search for the movie "Titanic" would it look like this `GET movies?title=Titanic`.In case the movie does not exist it will not return anything.|
 
