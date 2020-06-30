@@ -144,7 +144,7 @@ Status: 200 OK
 ### Create list:
 <table>
     <tr>
-        <td>POST /users/:user_id/lists</td>
+        <td>POST /lists</td>
     </tr>
 </table>
 
@@ -178,7 +178,7 @@ Status: 201 Created
 ### Show list:
 <table>
     <tr>
-        <td>GET /users/:user_id/lists/:list_id</td>
+        <td>GET /lists/:list_id</td>
     </tr>
 </table>
 
@@ -197,7 +197,7 @@ Status: 200 OK
 ### Update list:
 <table>
     <tr>
-        <td>PUT /users/:user_id/lists/:list_id</td>
+        <td>PUT /lists/:list_id</td>
     </tr>
 </table>
 
@@ -217,7 +217,7 @@ Status: 204 No content
 ### Delete list:
 <table>
     <tr>
-        <td>DELETE /users/:user_id/lists/:list_id</td>
+        <td>DELETE /lists/:list_id</td>
     </tr>
 </table>
 
