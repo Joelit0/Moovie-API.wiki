@@ -230,16 +230,9 @@ Status: 204 No content
 ### Add movie to list:
 <table>
     <tr>
-        <td>PUT users/:user_id/lists/:list_id/movies</td>
+        <td>PUT /movies/:movie_id/lists/:list_id</td>
     </tr>
 </table>
-
-**EXAMPLE:**
-```
-{
-    "movie_id" : 7281538
-}
-```
 
 **RESPONSE:**
 ```
@@ -249,7 +242,7 @@ Status: 204 No content
 ### Remove movie from list:
 <table>
     <tr>
-        <td>DELETE /users/:user_id/lists/:list_id/movies/:movie_id</td>
+        <td>DELETE /movies/:movie_id/lists/:list_id</td>
     </tr>
 </table>
 
